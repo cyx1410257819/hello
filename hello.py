@@ -2,7 +2,8 @@
 """Hello World example"""
 
 
-def main():
+def main() -> None:
+    """Print Hello World message."""
     print("Hello, World!")
 
 
